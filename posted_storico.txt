@@ -3,6 +3,7 @@
 # STORICO PRODOTTI POSTATI - NON CANCELLARE MAI QUESTO FILE!
 # Se lo cancelli, il bot ricomincia a postare gli stessi prodotti!
 00229c70dc4d99a6
+002fe620c81bd7c2
 0037c736ee6f7009
 004ec393a6c746c5
 005005637736efba
@@ -153,6 +154,7 @@
 1c07d0a5005acc8e
 1c1703c062bcd4cf
 1c4063b2c804d7df
+1c660f936a7107cd
 1ca145dd0a25a44b
 1d4989a100c1adc4
 1d8fad4e147143ef
@@ -270,6 +272,7 @@
 34352e7ed06f3d4e
 347f28688bae45a4
 34a0a21f71f1b93f
+34c14452673f4554
 34c3e0a0c81eed08
 34e962ae50b0b498
 352bd69d2af2d5fe
@@ -407,6 +410,7 @@
 5291aa31598e2c39
 52d22153ad32c59f
 5306af5d800242d3
+535bfc4ed44499ee
 537af5f018ffd32e
 53f52af5675acb31
 541261e97b600a8e
@@ -439,6 +443,7 @@
 5b5be35f6dd8d4b7
 5c429676b7fd09f5
 5c4d2a771a866049
+5c6f4bb79384e2a6
 5c772a536299f94d
 5cb868ebb1079117
 5cfac3c40f01f0aa
@@ -457,12 +462,14 @@
 6078f54206c3c659
 6112c0b774a03252
 61230705ef21cca0
+61268ec6dfadcdd9
 616bf339db1c0c4a
 619a9c4f2bec9c45
 61aa6575f2638387
 61b0ac78d7876f0a
 61e14b1901ae19df
 61e45d09b55478ff
+6241721750dcb661
 626a5bdebfa246a7
 62d6ddf1e7aec71f
 62fc51e258c7740d
@@ -474,6 +481,7 @@
 63f59a1131bf3ccd
 644e0a8684f6d5c5
 6491c32f2a226367
+64c12008f706f70e
 6508f3502a5180d8
 65303053bbc865c0
 6536f0b85aab65b1
@@ -528,6 +536,7 @@
 716ac63455e49605
 718f0033faa6e481
 71ab2767e181840a
+71d3ea321d762e25
 71e3eccc5a8c7e9c
 7239e1382ebd0ce7
 72844ea984c5b95b
@@ -545,6 +554,7 @@
 75109f160bea78a0
 75f850b5145cf2dd
 7606085a467ca7e3
+761a223fd72f1103
 765b2e04de87a95e
 769acdd76c86789c
 76a0266ec4c48fa4
@@ -560,6 +570,7 @@
 783b83facd288fe0
 784cdd62bb22edc8
 7877be9bfcd0f309
+78c3ad0a68f5b4e0
 78c9c185d9b7e9aa
 78d22798b4190202
 7977b9135037a55c
@@ -629,6 +640,7 @@
 861bb921d479ab11
 8675c398f8184d56
 8697f1c3f92110be
+86a88f84346491fb
 86b940e5d97ffdf9
 8734810f9268a2d1
 87520467be4589f2
@@ -985,6 +997,7 @@ be3a47570bd1f7fa
 bebaeaf975ea9e1f
 befa6eacf06dc102
 benyar design
+berretto coste
 betacarotene acceleratore
 bevinsee 12000lm
 bf99bec0070fef22
@@ -1048,6 +1061,7 @@ c11e500a09d8164f
 c123f0d2ed7f2055
 c129e8fcbea19085
 c14fbf3be7c35e40
+c18bda656d00bd73
 c1e122642da20081
 c205714e0bb15530
 c22aeff799851ae1
@@ -1073,6 +1087,7 @@ c7c1d9bc72dd87d3
 c7ca0403a3e792c8
 c8337c96ca1749ef
 c83a165e58987f96
+c85ffc9c5295cc39
 c8bf9cc41fd8bf69
 c8debe0f76116a55
 c8e1385b37c6fa77
@@ -1138,6 +1153,7 @@ ceed957ad73c7cf5
 cef382cf8d155be0
 cell pt
 centralina controllo
+centrotavola natalizio
 centrotavola vetro
 cerimonia solidale
 cervo alex
@@ -1159,6 +1175,7 @@ chuwi minibook
 ciclette casa
 cinghia doppia
 cinghia terapia
+cinghiale charlie
 cintura allenamento
 cinturino antirussamento
 cinturino elastico
@@ -1166,6 +1183,7 @@ cinturino intrecciato
 cinturino originale
 ciotola
 ciotola cani
+ciotola porcellana
 clementoni clemmy
 clloio classic
 cloudray od6
@@ -1211,6 +1229,7 @@ copertura solare
 copozz esa
 copozz occhialini
 coppia upupe
+copripiumino s
 cornice tavolo
 cornici collage
 correttore posturale
@@ -1227,6 +1246,7 @@ cuffie sportive
 cuffie stereo
 culla multifunzionale
 cuociuova elettrico
+curling paralimpico
 cuscino schienale
 custodia console
 custodia mini
@@ -1279,6 +1299,7 @@ d8be36da66337381
 d8c62527d9020c42
 d9aa66b72ee41436
 d9c06055f2e04d8f
+d9f92e32e5efe143
 da280db50ece0f72
 da4cd60f3e86f7db
 da512bb6a3df9963
@@ -2516,6 +2537,7 @@ https://www.thun.com/media/catalog/product/F/3/F3317A82-A82-01.jpg
 https://www.thun.com/media/catalog/product/F/3/F3359H90B-H90B-01.jpg
 https://www.thun.com/media/catalog/product/F/3/F3370A99-A99-01.jpg
 https://www.thun.com/media/catalog/product/F/3/F3408H90-H90-01.jpg
+https://www.thun.com/media/catalog/product/F/3/F3410H90-H90-01.jpg
 https://www.thun.com/media/catalog/product/F/3/F3411H90-H90-01.jpg
 https://www.thun.com/media/catalog/product/F/3/F3414H90-H90-01.jpg
 https://www.thun.com/media/catalog/product/H/1/H1651P55-P55-01.jpg
@@ -2527,11 +2549,14 @@ https://www.thun.com/media/catalog/product/K/3/K3079B90-B90-01.jpg
 https://www.thun.com/media/catalog/product/K/3/K3659H90-H90-01.jpg
 https://www.thun.com/media/catalog/product/P/4/P4102E09-E09-01.jpg
 https://www.thun.com/media/catalog/product/P/4/P4104E09-E09-01.jpg
+https://www.thun.com/media/catalog/product/P/5/P5084P00-P00-01.jpg
+https://www.thun.com/media/catalog/product/P/5/P5086P00-P00-01.jpg
 https://www.thun.com/media/catalog/product/P/5/P5096P00-P00-01.jpg
 https://www.thun.com/media/catalog/product/S/2/S2222H90B-H90B-01.jpg
 https://www.thun.com/media/catalog/product/S/2/S2346A88-A88-01.jpg
 https://www.thun.com/media/catalog/product/S/3/S3080A83-A83-01.jpg
 https://www.thun.com/media/catalog/product/S/3/S3090A88-A88-01.jpg
+https://www.thun.com/media/catalog/product/S/3/S3109A88-A88-01.jpg
 https://www.thun.com/media/catalog/product/S/3/S3113A82-A82-01.jpg
 https://www.thun.com/media/catalog/product/S/3/S3117A82-A82-01.jpg
 https://www.thun.com/media/catalog/product/S/3/S3212A88-A88-01.jpg
@@ -2568,8 +2593,10 @@ https://www.thun.com/media/catalog/product/T/1/T10521316H90-H90-01.jpg
 https://www.thun.com/media/catalog/product/T/1/T10531250A91-A91-01.jpg
 https://www.thun.com/media/catalog/product/T/1/T10712635P00-P00-01.jpg
 https://www.thun.com/media/catalog/product/T/1/T10722640P00-P00-01.jpg
+https://www.thun.com/media/catalog/product/T/1/T10727641P00-P00-01.jpg
 https://www.thun.com/media/catalog/product/T/1/T10730349P00-P00-01.jpg
 https://www.thun.com/media/catalog/product/T/1/T10756558P00-P00-01.jpg
+https://www.thun.com/media/catalog/product/T/1/T10760477P00-P00-01.jpg
 https://www.thun.com/media/catalog/product/T/1/T10789214P00-P00-01_1.jpg
 https://www.thun.com/media/catalog/product/T/1/T10851219H87-H87-01.jpg
 https://www.thun.com/media/catalog/product/T/1/T10904635P00-P00-01.jpg
@@ -2584,11 +2611,14 @@ https://www.thun.com/media/catalog/product/T/1/T11583669P00-P00-01.jpg
 https://www.thun.com/media/catalog/product/T/1/T11594672P00-P00-01.jpg
 https://www.thun.com/media/catalog/product/T/1/T11598675P00-P00-01.jpg
 https://www.thun.com/media/catalog/product/T/1/T11600675P00-P00-01.jpg
+https://www.thun.com/media/catalog/product/T/1/T11601678P00-P00-01.jpg
 https://www.thun.com/media/catalog/product/T/1/T11649338P00-P00-01.jpg
 https://www.thun.com/media/catalog/product/T/1/T11657282A91-A91-01.jpg
 https://www.thun.com/media/catalog/product/T/1/T11702635P00-P00-01.jpg
+https://www.thun.com/media/catalog/product/T/1/T11706348P00-P00-01.jpg
 https://www.thun.com/media/catalog/product/T/1/T11715348P00-P00-01.jpg
 https://www.thun.com/media/catalog/product/T/1/T11819209P00-P00-01.jpg
+https://www.thun.com/media/catalog/product/T/1/T11842272H90-H90-01.jpg
 https://www.thun.com/media/catalog/product/T/1/T11844272H90-H90-01.jpg
 https://www.thun.com/media/catalog/product/T/1/T11846430P00-P00-01.jpg
 https://www.thun.com/media/catalog/product/T/1/T11857054P00-P00-01.jpg
@@ -2607,7 +2637,9 @@ https://www.thun.com/media/catalog/product/T/1/T13212640P00-P00-01.jpg
 https://www.thun.com/media/catalog/product/T/1/T13221209P00-P00-01.jpg
 https://www.thun.com/media/catalog/product/T/1/T13245372P00-P00-01.jpg
 https://www.thun.com/media/catalog/product/T/1/T13264213P00-P00-01.jpg
+https://www.thun.com/media/catalog/product/T/1/T13304057P00-P00-05.jpg
 https://www.thun.com/media/catalog/product/T/1/T13362230H90-H90-01.jpg
+https://www.thun.com/media/catalog/product/T/1/T13387254H90-H90-01.jpg
 https://www.thun.com/media/catalog/product/V/3/V3136H90-H90-01.jpg
 https://www.thun.com/media/catalog/product/V/5/V5854P00EC-P00EC-01_1.jpg
 https://www.thun.com/media/catalog/product/a/d/adozione_img_ist_1080x1080_1__1.png
@@ -2619,12 +2651,14 @@ https://www.thun.com/media/catalog/product/f/3/f3276h90-h90-01.jpg
 https://www.thun.com/media/catalog/product/f/r/fronte_fronte_low.jpg
 https://www.thun.com/media/catalog/product/h/3/h3468p00-p00-01.jpg
 https://www.thun.com/media/catalog/product/h/3/h3575p00ec-p00ec-01.jpg
+https://www.thun.com/media/catalog/product/h/3/h3629p00ec-p00ec-01_1.jpg
 https://www.thun.com/media/catalog/product/i/r/irlanda-intera-mod_1_.jpg
 https://www.thun.com/media/catalog/product/p/3/p3647m98-m98-01.jpg
 https://www.thun.com/media/catalog/product/p/4/p4099e09-e09-01.jpg
 https://www.thun.com/media/catalog/product/p/r/progetto_senza_titolo_-_2026-11-24t172657.778.jpg
 https://www.thun.com/media/catalog/product/p/r/progetto_senza_titolo_80_.jpg
 https://www.thun.com/media/catalog/product/s/3/s3286h90-h90-01.jpg
+https://www.thun.com/media/catalog/product/s/3/s3451p00-p00-01_1.jpg
 https://www.thun.com/media/catalog/product/t/1/t10031276h90-01.jpg
 https://www.thun.com/media/catalog/product/t/1/t10266348p00-01.jpg
 https://www.thun.com/media/catalog/product/t/1/t10267349p00-01.jpg
@@ -2642,6 +2676,7 @@ https://www.thun.com/media/catalog/product/t/1/t10913239p00-02.jpg
 https://www.thun.com/media/catalog/product/t/1/t11414650p00-02.jpg
 https://www.thun.com/media/catalog/product/t/1/t11440201p00-02.jpg
 https://www.thun.com/media/catalog/product/t/1/t11441201p00-03.jpg
+https://www.thun.com/media/catalog/product/t/1/t11528302h90r-01.jpg
 https://www.thun.com/media/catalog/product/t/1/t11553668p00b-01.jpg
 https://www.thun.com/media/catalog/product/t/1/t11572462p00-01.jpg
 https://www.thun.com/media/catalog/product/t/1/t11644210p00-01.jpg
@@ -2667,6 +2702,7 @@ https://www.thun.com/media/catalog/product/t/1/t13053227p00-01.jpg
 https://www.thun.com/media/catalog/product/t/1/t13055237p00-01.jpg
 https://www.thun.com/media/catalog/product/t/1/t13061475p00-02.jpg
 https://www.thun.com/media/catalog/product/t/1/t13105100p00-01.jpg
+https://www.thun.com/media/catalog/product/t/1/t13133100p00-01.jpg
 https://www.thun.com/media/catalog/product/t/1/t13167348p00-01.jpg
 https://www.thun.com/media/catalog/product/t/1/t13169348p00-03.jpg
 https://www.thun.com/media/catalog/product/t/1/t13170349p00-02.jpg
@@ -2849,10 +2885,12 @@ mini calendario
 mini cane
 mini gatto
 mini lampada
+mini lumaca
 mini pettirosso
 mini telefono
 mini turbo
 mini umidificatore
+minions addobbo
 minions portafoto
 mirino tattico
 miscelatore professionale
@@ -2883,6 +2921,7 @@ mug limited
 mulin percussion
 mulinello spinning
 mulinello traina
+multi pochette
 multimetro aneng
 mystery ufo
 netac m
@@ -2915,6 +2954,7 @@ onevan kit
 orcio bomboniera
 orecchini ad
 orecchini creola
+orecchini pendente
 orecchini pendenti
 orecchini pin
 orecchini tondi
@@ -2989,6 +3029,8 @@ phatoil 1pcs
 philips ultinon
 piastra accessorio
 piastra arricciacapelli
+piatti 18
+piatto porcellana
 pickup basso
 pickup chitarra
 pinza spelafili
@@ -3208,6 +3250,7 @@ tappeto gioco
 tappeto ingresso
 tastierino rfid
 tavola sup
+tavolo
 tazza natalizia
 teclast t65
 teddy lei
@@ -3245,7 +3288,9 @@ torre 3
 tortiera porcellana
 tostapane elettrico
 tosuod cuscinetto
+tote bag
 tovaglia 12
+tovaglia thunland
 toylinx rc
 trampolieri pesca
 trapano wireless
