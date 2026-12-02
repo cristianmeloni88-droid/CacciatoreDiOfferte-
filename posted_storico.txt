@@ -2,6 +2,7 @@
 # Qui il bot scrive tutti i prodotti gia' postati su Telegram.
 # STORICO PRODOTTI POSTATI - NON CANCELLARE MAI QUESTO FILE!
 # Se lo cancelli, il bot ricomincia a postare gli stessi prodotti!
+0011f3ada5a3d8f6
 00229c70dc4d99a6
 002fe620c81bd7c2
 0037c736ee6f7009
@@ -57,6 +58,7 @@
 09eb1272b68e22f1
 0a1e910026456a4b
 0a43db30995bbef0
+0a79811ff77d1b67
 0aa95d0737d8f39d
 0ab7c0026a598c81
 0ad235a9139d0feb
@@ -193,6 +195,7 @@
 2 bavette
 2 bicchieri
 2 bicchierini
+2 contenitori
 2 farfalle
 2 fiume
 2 fl
@@ -200,6 +203,7 @@
 2 rampe
 2 tazzine
 2 tovaglioli
+2 uccelli
 20 40
 20 colori
 200f2bd6fc2749e7
@@ -277,6 +281,7 @@
 2e514f4382e4dc17
 2e563078b0d9b658
 2e93bed36ffa3e0d
+2e9d9c599cd4903a
 2e9f2bb977cc82f3
 2efedb17cb4b2633
 2f399437cc03cd67
@@ -487,6 +492,7 @@
 54636c03f5226c4a
 5479ea4162285759
 549b32ad1c5ab38d
+5526511cfeef8cc0
 5532b5f6209f61d1
 555919fe6b70722b
 55680e89c7625990
@@ -509,6 +515,7 @@
 5a22daa22d30099b
 5a28893f70a52ed3
 5aab088115cc6a13
+5ac77f1eb646358d
 5acdd72e74f291d0
 5b0669b5bf2daad3
 5b5be35f6dd8d4b7
@@ -525,6 +532,7 @@
 5e79388055f035d5
 5eff0546da100898
 5f4805643934969c
+5f55291017a97af7
 5f72938ee9126b70
 5fa3dd66d46ac8d7
 5ff0521d69823cee
@@ -621,6 +629,7 @@
 700069a1b34cce33
 70093c58d449d9e7
 702e2a4e5c924635
+71367ccc6f6842cd
 713febe1ef0cccc8
 715e0558428dfdb5
 71656196c0aa326e
@@ -648,6 +657,7 @@
 74458699a4b068c2
 75109f160bea78a0
 757d8c0879fcd6d7
+75826495d43df352
 75f850b5145cf2dd
 7606085a467ca7e3
 761a223fd72f1103
@@ -718,6 +728,7 @@
 823a979156190c62
 824cfc8692ce869d
 82634dc553bffed1
+8273afcebfacd777
 82b535d71d33b06e
 82f5c9bcd85d6792
 83 punte
@@ -769,6 +780,7 @@
 8abae9193e2f051a
 8b0c774b3429fe84
 8b13977f3e8261db
+8b21fd72958bf5c3
 8b363707cee14e04
 8b3f218fbb5895da
 8b42666bca310d46
@@ -864,6 +876,7 @@
 99d59b6b691df29b
 9a1619171757b37c
 9a355a6b12e6adef
+9a77869244c31a76
 9a9a64fb86f9ccdb
 9afc64e1f4d70eb0
 9b12eb63de244ce6
@@ -1047,6 +1060,7 @@ autel al319
 autentico martello
 autentico modello
 autoradio 2din
+avviatore emergenza
 avvolgicavo 2
 ayn thor
 b0071a49e1a95a12
@@ -1082,6 +1096,7 @@ b4fbfe9d746df07c
 b523ec3330a6a548
 b52fb9589390f648
 b535c0fd07644c7f
+b5360bcef1a99815
 b5538d4f65f2ff02
 b575202f661f7b69
 b59b3bed3c7adad2
@@ -1259,6 +1274,7 @@ c85ffc9c5295cc39
 c8bf9cc41fd8bf69
 c8debe0f76116a55
 c8e1385b37c6fa77
+c972edecd9dcfdca
 c99606f32f2bb3df
 ca2b9bd48e08847e
 ca6894eed01a83e7
@@ -1398,6 +1414,7 @@ confezione 2
 confezione 7
 coniglio roger
 connettore cambio
+console gioco
 contec ca10s
 contenitore salvaspazio
 continental 700c
@@ -1622,6 +1639,7 @@ ebc31f06a1606613
 ec0546fd096c8081
 ec25bea248a20e97
 ec33d34af9ff7c67
+ecb7aec018e0e529
 ecc1d30305174b48
 ed0ccaea8fa9b33f
 ed33566a447f01fc
@@ -1634,6 +1652,7 @@ eefc5d041544f21f
 ef63a07e9a5e6de2
 efc3994b5ad0facf
 effe02554be12c31
+egon furstenberg
 elefante elly
 elettrostimolatore 5
 endoscopio industriale
@@ -1691,6 +1710,7 @@ f735668d00e2adea
 f75826d897865e87
 f78579c4aed881bd
 f786678237c8905f
+f7a26985150fa3ec
 f7d30d96bc1c1c08
 f7fe0c2ad2b995e8
 f81185b2665bcbaa
@@ -1753,6 +1773,7 @@ filamento petg
 filamento stampante
 filtro rete
 filtro telescopio
+fitness corpo
 flskee body
 flymile adattatore
 focolare
@@ -2652,6 +2673,7 @@ https://www.doctorquality.it/wp-content/uploads/2025/07/71y6roeefnl._ac_sl1500_.
 https://www.doctorquality.it/wp-content/uploads/2025/07/miss_rose_1.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/07/s-l1600_187_6.png
 https://www.doctorquality.it/wp-content/uploads/2025/07/whatsapp_image_2025-05-29_at_15.35.16_1.jpeg
+https://www.doctorquality.it/wp-content/uploads/2025/07/ysll8459001-87090660_3834428546.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/08/10e130fa-229f-45bc-a010-974ff013c547_1.jpeg
 https://www.doctorquality.it/wp-content/uploads/2025/08/123165.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/08/41ctgb7hazl._ac_.jpg
@@ -2679,6 +2701,7 @@ https://www.doctorquality.it/wp-content/uploads/2025/08/molacat-brinquedo-especi
 https://www.doctorquality.it/wp-content/uploads/2025/08/ventilatore-a-piantana-5-pale-in-acciaio-regolabile-oscillante-3-velocita-fs40-2_2_.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/08/wg535_1.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/09/000000000032.jpg
+https://www.doctorquality.it/wp-content/uploads/2025/09/173160603477-3.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/09/1_5_4.jpeg
 https://www.doctorquality.it/wp-content/uploads/2025/09/3d_uv_gel.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/09/41bcqpxzw1l.jpg
@@ -2757,6 +2780,7 @@ https://www.doctorquality.it/wp-content/uploads/2026/03/81lyat4m1xl._ac_sl1500_.
 https://www.doctorquality.it/wp-content/uploads/2026/03/81qtzgs0dgs._ac_sl1500_.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/adavd0ad5a5.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/asciugacapelli_1.jpg
+https://www.doctorquality.it/wp-content/uploads/2026/03/avdfbhsdgb.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/c0.jpeg
 https://www.doctorquality.it/wp-content/uploads/2026/03/d54dgn1dg.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/d5hd6h.jpg
@@ -2779,6 +2803,7 @@ https://www.doctorquality.it/wp-content/uploads/2026/03/hgjhg.png
 https://www.doctorquality.it/wp-content/uploads/2026/03/jfjsd_1.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/jghdkjgh.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/kfhskjhgs_1.jpg
+https://www.doctorquality.it/wp-content/uploads/2026/03/la_78661b4a64be663682e8cb037d9719ad8cd1531144631_2_.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/lampadine.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/mobile_bianco_2.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/pallone_spugna_con_stelle.jpeg
@@ -2790,6 +2815,7 @@ https://www.doctorquality.it/wp-content/uploads/2026/03/s-l1600_1__97.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/s-l1600_2__97_1.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/sagsagsag.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/screenshot_2026-03-12_103543.png
+https://www.doctorquality.it/wp-content/uploads/2026/03/sdfdsf.png
 https://www.doctorquality.it/wp-content/uploads/2026/03/sdvsfvfbdgbfdg.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/testina-decespugliatore-universale-trimmer.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/yutuytuy_1.jpg
@@ -2801,6 +2827,7 @@ https://www.doctorquality.it/wp-content/uploads/2026/05/16e32734-d383-4b16-968b-
 https://www.doctorquality.it/wp-content/uploads/2026/05/41x8ksf_l9l._ac_.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/05/503160_1.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/05/529b37e8-34e3-45fc-93ad-9d877e02ebad_1-1.png
+https://www.doctorquality.it/wp-content/uploads/2026/05/61n12pbr5xl._ac_sl1001_.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/05/61ypf63guhl._ac_sl1500_.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/05/6511a1cb-896f-4c97-82d5-59c6ad741a96-1.png
 https://www.doctorquality.it/wp-content/uploads/2026/05/a6dv1a65d1v6a1dv_1.jpg
@@ -2812,6 +2839,7 @@ https://www.doctorquality.it/wp-content/uploads/2026/05/dd68b6dc-8229-47bd-ab6d-
 https://www.doctorquality.it/wp-content/uploads/2026/05/dgbsgbsdfgb_1.png
 https://www.doctorquality.it/wp-content/uploads/2026/05/dictrolux_aspiracenere_600w_1.png
 https://www.doctorquality.it/wp-content/uploads/2026/05/dsfds.jpg
+https://www.doctorquality.it/wp-content/uploads/2026/05/fdfdsf.png
 https://www.doctorquality.it/wp-content/uploads/2026/05/fgfgfgffg.png
 https://www.doctorquality.it/wp-content/uploads/2026/05/fresa_unghie.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/05/gbdgbdgnfh.jpg
@@ -2826,6 +2854,8 @@ https://www.doctorquality.it/wp-content/uploads/2026/05/s-l1600_6_1.png
 https://www.doctorquality.it/wp-content/uploads/2026/05/sfasfas_1.png
 https://www.doctorquality.it/wp-content/uploads/2026/05/soyto.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/05/svbdbfbnfnhfgnf_1.jpg
+https://www.doctorquality.it/wp-content/uploads/2026/06/3dc94dd0-8caa-41f9-9827-cbc4ac080817_2_11zon.webp
+https://www.doctorquality.it/wp-content/uploads/2026/06/61hwqcfieil._ac_sl1001__1.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/06/61lyasyiqol._ac_sl1500_.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/06/6ea481df-7087-429c-a049-54e150837f13_1_11zon.webp
 https://www.doctorquality.it/wp-content/uploads/2026/06/aa6a3fe7-527d-4641-b429-f1395a8d5e0b_9_11zon.webp
@@ -2834,12 +2864,14 @@ https://www.doctorquality.it/wp-content/uploads/2026/09/0a0af91f-3c2c-4552-8d38-
 https://www.doctorquality.it/wp-content/uploads/2026/09/43ec95b2-2a05-4679-95b6-96c173fa188b.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/09/61cfqylmz6l._ac_sl1300_.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/09/85a82f9b-65e6-4c3d-96df-c1caaf07b278_3_11zon.webp
+https://www.doctorquality.it/wp-content/uploads/2026/09/f8eebbc9-b4cd-48ef-9617-20f3432350e1_6_11zon.webp
 https://www.doctorquality.it/wp-content/uploads/2026/09/fea98e67-996a-4fec-b0b4-a66100f29585_11zon.webp
 https://www.doctorquality.it/wp-content/uploads/2026/09/ggfg.png
 https://www.doctorquality.it/wp-content/uploads/2026/09/rgb_led_soft_ring_light_mj26.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/10/033a6603-6c58-4479-b688-a4981caa2bea_11zon.webp
 https://www.doctorquality.it/wp-content/uploads/2026/10/16302d3c-3891-4d0d-b61b-3d32a5013866_2_11zon.webp
 https://www.doctorquality.it/wp-content/uploads/2026/10/5e6682e1-784e-43ce-bac1-764d0f495863.webp
+https://www.doctorquality.it/wp-content/uploads/2026/10/601099825417186-0-1791295132954.webp
 https://www.doctorquality.it/wp-content/uploads/2026/10/6eae48d0-74a1-40c0-b700-c604f53edebf.webp
 https://www.doctorquality.it/wp-content/uploads/2026/10/7c45e239-1bcb-4780-9434-7cb4831d058d_2_11zon.webp
 https://www.doctorquality.it/wp-content/uploads/2026/10/842c0847-d68a-4104-87d5-bbbea6f4c4ca.webp
@@ -2847,11 +2879,13 @@ https://www.doctorquality.it/wp-content/uploads/2026/10/97eb219e-fc2d-4ddf-8b0b-
 https://www.doctorquality.it/wp-content/uploads/2026/10/98cf6769-f656-483e-938c-392622a876d4_6_11zon.webp
 https://www.doctorquality.it/wp-content/uploads/2026/10/9c6ca5db-f646-4768-880b-f65ccfaf3240.webp
 https://www.doctorquality.it/wp-content/uploads/2026/10/b154d439-1917-49ee-a09a-d72707df2675.webp
+https://www.doctorquality.it/wp-content/uploads/2026/10/b6cc32e3-78e7-497d-b0a0-c1be3be0dd5f_1.webp
 https://www.doctorquality.it/wp-content/uploads/2026/10/corpo-in-lega-di-titanio-2-08-schermo_1__1_1_1_11zon_1.webp
 https://www.doctorquality.it/wp-content/uploads/2026/10/download_27_.webp
 https://www.doctorquality.it/wp-content/uploads/2026/10/download_30_.webp
 https://www.doctorquality.it/wp-content/uploads/2026/10/e7fdd137-eb9d-4a97-a4e0-bb750eba1587.webp
 https://www.doctorquality.it/wp-content/uploads/2026/10/image_7_11zon.webp
+https://www.doctorquality.it/wp-content/uploads/2026/10/whatsapp_image_2026-02-16_at_09.41.25.webp
 https://www.doctorquality.it/wp-content/uploads/2026/11/30000535-1286547268-646000_s8mpp4n1yses_large.webp
 https://www.doctorquality.it/wp-content/uploads/2026/11/4044945d7b96ae3246407d645429b0bd.webp
 https://www.doctorquality.it/wp-content/uploads/2026/11/41nlyparvkl._sl500_._ac_sl500__2.webp
@@ -2859,6 +2893,8 @@ https://www.doctorquality.it/wp-content/uploads/2026/11/42b55a36-0ce7-4f98-8ff5-
 https://www.doctorquality.it/wp-content/uploads/2026/11/51hffj7eerl._ac_sl1500_.webp
 https://www.doctorquality.it/wp-content/uploads/2026/11/57b734aa-4422-4be6-ad52-913d756bb3bf_1_.webp
 https://www.doctorquality.it/wp-content/uploads/2026/11/6192imsrjrl._ac_sl1500__1.webp
+https://www.doctorquality.it/wp-content/uploads/2026/11/61ftyqnr98l._ac_sl1500_.webp
+https://www.doctorquality.it/wp-content/uploads/2026/11/61g-sqgjnfl._ac_.webp
 https://www.doctorquality.it/wp-content/uploads/2026/11/71fmmi1ajdl._ac_sl1500_.webp
 https://www.doctorquality.it/wp-content/uploads/2026/11/71fqc51nj9l._ac_sl1500_.webp
 https://www.doctorquality.it/wp-content/uploads/2026/11/71nogpflikl._ac_sl1500_.webp
@@ -3414,6 +3450,7 @@ ovetto cioccolato
 ozer 50
 p2008 4s2p
 paletta dessert
+paletta raccogli
 palla rotante
 palloncini tema
 pallone calcio
@@ -3457,6 +3494,7 @@ pesi oscillazione
 pet pooper
 pet portatile
 pettine
+pettine elettrico
 pettine laser
 pettirosso ceramica
 pezzolina anti
@@ -3521,6 +3559,7 @@ prato sintetico
 preamplificatore phono
 presina guantone
 processore cpu
+professionale spazzole
 profumatore auto
 profumatore fiore
 profumatore giardino
@@ -3571,11 +3610,13 @@ rokr mechmix
 router mobile
 router tenda
 royalty line
+ruota porta
 s09 affilacoltelli
 sacra famiglia
 sagome puzzle
 saldatrice portatile
 salvadanaio digitale
+salviette anti
 sanda 6320
 scaffale angolare
 scarpe ballerine
@@ -3644,6 +3685,7 @@ sonoff ef2g
 sonoff pow
 sougayilang 8
 sovol 2
+spazzola massaggiante
 spazzola multifunzione
 speaker bt
 specchi moto
@@ -3823,7 +3865,9 @@ vevor comando
 vevor scaffale
 viandante presepe
 vibratore piastrelle
+videocamera wifi
 viltrox 16mm
+visbella kit
 visore realt
 vittoria corsa
 w5522 supporto
@@ -3848,6 +3892,7 @@ yofidra 5in1
 yofidra chiave
 yuup balsamo
 yuxin cartoon
+yves saint
 z13 ultra
 zaino impermeabile
 zaino mamma
