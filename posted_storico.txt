@@ -40,6 +40,7 @@
 051c85e0734296dc
 05796e0754ab09d6
 05a2d04960b98ae6
+05d5ed704e853b65
 062833ca7e6e11ac
 06d8d381453aee3b
 070a7b84d713a44c
@@ -345,6 +346,7 @@
 34a0a21f71f1b93f
 34c14452673f4554
 34c3e0a0c81eed08
+34d718888698d5e7
 34e962ae50b0b498
 34f10195f0792747
 352bd69d2af2d5fe
@@ -381,6 +383,7 @@
 3a504c2bc50e627c
 3a6bb23a323d134d
 3a753ce45fb9e460
+3aceb07e592031d4
 3ad054e7be70c7a2
 3b180de287a63002
 3bb388cfd7b3eee1
@@ -441,6 +444,7 @@
 44be000318ff06e8
 45363315db08832e
 455fba6c70afe7d7
+457a17936fda7406
 460b3d39777a528e
 46a08f2ba045e5b5
 46a3e5ce7349840e
@@ -529,6 +533,7 @@
 55f2a095c3ff22ed
 5604f143459f69e5
 56162071fa6e3701
+5643705b60dd8649
 56c752a0e25d1b3f
 56c7d8e1c53dde8a
 573ed38b34d78d49
@@ -547,6 +552,7 @@
 5acdd72e74f291d0
 5b0669b5bf2daad3
 5b5be35f6dd8d4b7
+5c2c97b216dea496
 5c429676b7fd09f5
 5c48f6532d8541dd
 5c4d2a771a866049
@@ -630,6 +636,7 @@
 6a9b0a0d06ddfc84
 6aa0bf134edb31ea
 6aa2470b70cc7663
+6aa4c7f6af071dbb
 6ac1a350fc71239d
 6b09b5fd33fd3f54
 6b4b0c9c7fb9af89
@@ -654,6 +661,7 @@
 6e96405a2263491a
 6ea1f6b47fb49b7a
 6ea91087850775bb
+6f0bc528c461913c
 6f6560c7ae6e21db
 6f88b738cd0d8813
 6fb2830b32b6b04e
@@ -759,6 +767,7 @@
 80572e392fac4758
 809c8b5fa0e46bc5
 8109e58e0fd27cd3
+8196927cf5f3c366
 8199b7bd646c1c79
 81b2dfc47d572f35
 81e37b2e034a4820
@@ -921,6 +930,7 @@
 9a1619171757b37c
 9a355a6b12e6adef
 9a77869244c31a76
+9a914122545b8f2f
 9a9a64fb86f9ccdb
 9afc64e1f4d70eb0
 9b12eb63de244ce6
@@ -940,6 +950,7 @@
 9efcf27a003bf673
 9f4afc433016b57f
 9f6a64388a4bd2f0
+9f77299972457ad5
 9f925787694c3fba
 9fafd66302bc5b10
 <<<<<<< Updated upstream
@@ -970,6 +981,7 @@ a33be53f3533b819
 a351b9a64abe3bda
 a3faf37360216d23
 a45bbd50b0b9d086
+a467daad2a042435
 a4ec744037e72c46
 a4ed3026a888ff64
 a4f1e055454d5a1b
@@ -1048,6 +1060,7 @@ albero natale
 alimentatore muro
 alimentatore stabilizzato
 allarmi acustici
+altair sint
 altoparlante amplificatore
 alzata porcellana
 alzatacco silicone
@@ -1284,6 +1297,7 @@ bracci controllo
 bracciale dispositivo
 bracciolo portaoggetti
 braveway coppia
+breathing bear
 brocca argilla
 bromelina 5000
 bscobber gonfiatore
@@ -1295,6 +1309,7 @@ bymaocar pompa
 c028bb7a030467f9
 c049cd6ff30fffad
 c0551e28641c7385
+c06efd91fe7d353f
 c0a3dee47725caed
 c105eabbfdec9f8a
 c11e500a09d8164f
@@ -1341,6 +1356,7 @@ c8bf9cc41fd8bf69
 c8debe0f76116a55
 c8e1385b37c6fa77
 c972edecd9dcfdca
+c9883e8add4f7001
 c99606f32f2bb3df
 ca2b9bd48e08847e
 ca6894eed01a83e7
@@ -1523,6 +1539,7 @@ cruscotto dell
 cucchiaio forchetta
 cuccia cane
 cuffia gaming
+cuffie
 cuffie gaming
 cuffie over
 cuffie sportive
@@ -1712,6 +1729,7 @@ e9011af62975b0c0
 e9c7fa28d6350efa
 ea4781d33d697270
 eab7ad6ea2f05393
+eastpak zaino
 eb076edc0d9a12a5
 eb0f931fba3e8e12
 eb1b6939a8f0db6d
@@ -1740,6 +1758,7 @@ elettrostimolatore 5
 endoscopio industriale
 epomaker mix
 epomaker th108
+escape portachiave
 essager 2
 essgoo autoradio
 estensioni pedana
@@ -1761,6 +1780,7 @@ f28ad3ee1ea91f3d
 f312077486b8a31c
 f314aab8cdbcd730
 f3560a3d5bd2b0b8
+f3760037a4a09085
 f3885edfd9da117d
 f3c106595439e6f6
 f3c748d0e7faca83
@@ -1884,6 +1904,7 @@ frese fresatura
 frullatore frutta
 frullatore portatile
 fsle 4
+fusion serie
 gallo jack
 gambali morbidi
 gami 650nm
@@ -2806,6 +2827,7 @@ https://www.doctorquality.it/wp-content/uploads/2025/08/61gj0eb946l._ac_sl1500_.
 https://www.doctorquality.it/wp-content/uploads/2025/08/61mgib8epql._ac_sl1500_.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/08/61s-ocyt_gl._ac_sl1500_.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/08/71o1h9oziil._ac_sl1500_.jpg
+https://www.doctorquality.it/wp-content/uploads/2025/08/71qkblv16wl._ac_sl1200_.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/08/71sjsipqdel._ac_sl1500_-1.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/08/71xhaasni2l._ac_sl1500_.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/08/elettrostimolatore_5_in_1_1.jpg
@@ -2821,6 +2843,7 @@ https://www.doctorquality.it/wp-content/uploads/2025/08/ventilatore-a-piantana-5
 https://www.doctorquality.it/wp-content/uploads/2025/08/wg535_1.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/09/000000000032.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/09/173160603477-3.jpg
+https://www.doctorquality.it/wp-content/uploads/2025/09/1_15_2.png
 https://www.doctorquality.it/wp-content/uploads/2025/09/1_5_4.jpeg
 https://www.doctorquality.it/wp-content/uploads/2025/09/3d_uv_gel.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/09/41bcqpxzw1l.jpg
@@ -2844,6 +2867,7 @@ https://www.doctorquality.it/wp-content/uploads/2025/09/bt-1819_1.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/09/bussolamilitare.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/09/camera_2_antenne_1.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/09/ddddddd.png
+https://www.doctorquality.it/wp-content/uploads/2025/09/delfino_massaggiante_1.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/09/diffusore-legno-1.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/09/jiuhygytftc.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/09/jumper_batteria_1_.jpg
@@ -2884,12 +2908,14 @@ https://www.doctorquality.it/wp-content/uploads/2026/01/s-l1600_1__88.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/02/61zrgghqufl._ac_sl1000_.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/10020045_0_1_a2eb4fa33c100eb4e0f800ed6d0b6c09.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/1_1_1.jpeg
+https://www.doctorquality.it/wp-content/uploads/2026/03/20210610120258-cuffie-microfono-luci-led-rgb-gaming-controllo-volume-pc-console-1.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/28562954_3.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/5b10017a-1f24-48aa-a907-e786f3433970.png
 https://www.doctorquality.it/wp-content/uploads/2026/03/5b1r981rb98ybry8hbryhrtyt.jpeg
 https://www.doctorquality.it/wp-content/uploads/2026/03/61b83scs-1l._ac_sl1500_.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/61cgxvd8dhl._ac_sl1500_.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/61jgjsrehjl._ac_sl1500_.jpg
+https://www.doctorquality.it/wp-content/uploads/2026/03/61tke98wlfl._ac_sl1000_.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/62_ecc.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/6sf516sf69vs1f.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/71oikfof3nl._ac_sl1500_.jpg
@@ -2954,6 +2980,7 @@ https://www.doctorquality.it/wp-content/uploads/2026/05/adfad.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/05/alzatacco_1.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/05/carica2usb.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/05/crema_mani.jpg
+https://www.doctorquality.it/wp-content/uploads/2026/05/d7a01543-7a62-4eb0-a9c8-35aa4279a5c1_11zon-1.webp
 https://www.doctorquality.it/wp-content/uploads/2026/05/dd68b6dc-8229-47bd-ab6d-7c2e06a80630-1.png
 https://www.doctorquality.it/wp-content/uploads/2026/05/dgbsgbsdfgb_1.png
 https://www.doctorquality.it/wp-content/uploads/2026/05/dictrolux_aspiracenere_600w_1.png
@@ -3031,12 +3058,21 @@ https://www.doctorquality.it/wp-content/uploads/2026/11/grfgfgfg.webp
 https://www.doctorquality.it/wp-content/uploads/2026/11/images_31_.webp
 https://www.doctorquality.it/wp-content/uploads/2026/11/immagine_whatsapp_2024-09-30_ore_22.49.16_e6375655.webp
 https://www.doctorquality.it/wp-content/uploads/2026/11/jgjhhg.webp
+https://www.doctorquality.it/wp-content/uploads/2026/11/pink_otter.webp
 https://www.doctorquality.it/wp-content/uploads/2026/11/s-l1600_-_2023-04-05t115018.052.webp
 https://www.doctorquality.it/wp-content/uploads/2026/11/s-l1600_186_1.webp
 https://www.doctorquality.it/wp-content/uploads/2026/11/s3d6340c4fbcc4fa7a6535cbb3de6c91ai.webp
 https://www.doctorquality.it/wp-content/uploads/2026/11/schermata_2024-10-17_alle_09.59.41.webp
 https://www.doctorquality.it/wp-content/uploads/2026/11/scontimania_kit_4_in_1.webp
+https://www.doctorquality.it/wp-content/uploads/2026/11/screenshot_2026-11-10_150553_11zon.webp
 https://www.doctorquality.it/wp-content/uploads/2026/11/whatsapp_image_2024-10-30_at_09.42.27_2.webp
+https://www.lealine.eu/wp-content/uploads/2026/02/00404-S-01-3-scaled.jpg
+https://www.lealine.eu/wp-content/uploads/2026/02/10179-S-01.jpg
+https://www.lealine.eu/wp-content/uploads/2026/02/26495-S-01-scaled.jpg
+https://www.lealine.eu/wp-content/uploads/2026/02/54396-S-01.jpg
+https://www.lealine.eu/wp-content/uploads/2026/02/65045-S-01.jpg
+https://www.lealine.eu/wp-content/uploads/2026/02/99639-S-01-scaled.jpg
+https://www.lealine.eu/wp-content/uploads/2026/05/eastpakzainouomogrigio_1.jpg
 https://www.thun.com/media/catalog/product/3/0/3000x3000_bimbi-dal-mondo-ecommerce_5.jpg
 https://www.thun.com/media/catalog/product/9/_/9.jpg
 https://www.thun.com/media/catalog/product/A/0/A006B80-B80-01.jpg
@@ -3469,6 +3505,7 @@ massaggi
 massaggiatore facciale
 massaggiatore muscolare
 massaggiatore portatile
+massaggiatore vibrante
 materasso ad
 materasso molle
 matihur tp80
@@ -3743,6 +3780,7 @@ qcy tri
 qiyi fto
 quttin padella
 radio android
+rally sport
 raykube m5
 recensioni juzear
 recinzione corteccia
@@ -3777,6 +3815,7 @@ router tenda
 royalty line
 ruota porta
 s09 affilacoltelli
+sabrina carpenter
 sacra famiglia
 sagome puzzle
 saldatrice portatile
@@ -3846,6 +3885,7 @@ sofirn sd06
 sokany estrattore
 soldato presepe
 solette invisibili
+sonda temperatura
 songmics cassettiera
 songmics scala
 songmics scarpiera
@@ -3855,6 +3895,7 @@ sonoff ef2g
 sonoff pow
 sougayilang 8
 sovol 2
+spazzola districante
 spazzola massaggiante
 spazzola multifunzione
 speaker bt
@@ -3862,6 +3903,7 @@ specchi moto
 specchietto borsa
 splitter segnale
 spoiler posteriore
+sport xl
 spray ambiente
 spray olio
 spray tessuti
@@ -3927,6 +3969,7 @@ tappetini assorbenti
 tappetini igienici
 tappetino antispruzzo
 tappetino cibo
+tappetino gioco
 tappetino lettiera
 tappetino musicale
 tappetino sicurezza
@@ -3944,6 +3987,7 @@ tayo bus
 tazza natalizia
 tazze caff
 tazzina limited
+techmade sveglia
 teclast t65
 tecnologia penetrazione
 teddy lei
@@ -4038,6 +4082,7 @@ venditrice stoffe
 ventilatore collo
 ventilatore piantana
 ventilatore portatile
+ventilatore tavolo
 vestito cappuccetto
 vevor 24
 vevor comando
