@@ -10,7 +10,9 @@
 005005637736efba
 005e1e29f5a4c00c
 007ac60ffd7cf974
+00e86b93fc00b060
 01373cd0545d87a2
+013e6135c063580b
 0157ff4b411f5891
 01d9d1e7b332286b
 02005b4091472f95
@@ -389,6 +391,7 @@
 3bb388cfd7b3eee1
 3bbde5629d66eec4
 3bfc10122bb40236
+3c069f767ec2132c
 3c3f896ced3418f1
 3c57aaaccecd7ff8
 3c60b06f30acfce1
@@ -420,6 +423,7 @@
 4097968e9ec51ee7
 409abf6928d294f7
 409b93e08c28278c
+4143377a61201e98
 419ea8ed3bb6fe72
 41e748f5c70d1961
 41f4909b82e97cb2
@@ -506,6 +510,7 @@
 51a06173eb03d5f6
 51cafd627fbb91a2
 51f2e2e40e94c84c
+52018239bff392f3
 520c0fc6dc80a973
 5236584e5e753f50
 523e47c3fa0c1777
@@ -670,9 +675,11 @@
 6fe0f627c4998132
 6ff669882f44a8bc
 7 2din
+7 porte
 700069a1b34cce33
 70093c58d449d9e7
 702e2a4e5c924635
+708e9458a4ecb974
 71367ccc6f6842cd
 713febe1ef0cccc8
 715e0558428dfdb5
@@ -702,6 +709,7 @@
 75109f160bea78a0
 757d8c0879fcd6d7
 75826495d43df352
+75a70d99858fa8b7
 75f850b5145cf2dd
 7606085a467ca7e3
 761a223fd72f1103
@@ -724,6 +732,7 @@
 78c3ad0a68f5b4e0
 78c9c185d9b7e9aa
 78d22798b4190202
+79120d9a760cc164
 7977b9135037a55c
 79d6ac9a5a4506b7
 79ed08a43d0ddc25
@@ -817,6 +826,7 @@
 880a832eda99be59
 886b38f566fbc035
 88b255bfe934d9e7
+88b4789b2d5b3bbd
 892d6a5341e8fe07
 8973d5455f0c8982
 8983fe1290171fa8
@@ -990,6 +1000,7 @@ a52315b88dcef328
 a53df99b9a6e83be
 a569ee86227bbfa9
 a57aa2189ff95f81
+a58 plus
 a581aaf6ab4ceab8
 a5b9acd0086b20d0
 a6625c5ad775ef4e
@@ -1084,6 +1095,7 @@ angelo 50
 angelo annunciazione
 angelo parete
 animazione 3d
+antiappannante 200
 antipastiera sagomata
 anujewel 3mm
 anujewel anello
@@ -1149,6 +1161,7 @@ b250b4caf963ec7b
 b2569873e9ea9aed
 b27b0ecc317fafc3
 b2ad3b86e644be98
+b2c75145d389d164
 b2ca80e37851d3fa
 b32b5727b62df3a2
 b3373faa46e95371
@@ -1185,6 +1198,7 @@ b7fbad53bd0a54ec
 b80435c6829928db
 b8518dbf9fc8f7c0
 b86f0f6642589787
+b8b855e5f6ba0837
 b8b88b0bf40ac6b7
 b8c10bcfb51f5f54
 b8d7512b1acb6e49
@@ -1195,6 +1209,7 @@ b956f5ef67670dab
 b95ed4ff29f07e39
 b9956fde16249fe2
 b9a1b0e9c456034b
+b9cf621f6de04243
 b9e890d1fa545f60
 b9fe771cf29c1d80
 ba354a2d9e1f960e
@@ -1283,6 +1298,7 @@ borsa frigo
 borsa pochette
 borsa porta
 borsa portacellulare
+borsa promozionale
 borsa secchiello
 borsa shopping
 borsa spalla
@@ -1291,6 +1307,7 @@ borsa trasportino
 borsa trucco
 borsa weekend
 bosch bat043
+boss bottled
 bottega del
 box bambini
 bracci controllo
@@ -1361,6 +1378,7 @@ c99606f32f2bb3df
 ca2b9bd48e08847e
 ca6894eed01a83e7
 caace192a1c38c9a
+cab795b7474fa28c
 cab87a4380144a04
 cabletime scheda
 cachepot giallo
@@ -1470,6 +1488,7 @@ classici portachiavi
 clementoni clemmy
 clloio classic
 cloudray od6
+club cavo
 cnc non
 cofanetto gel
 colla extension
@@ -1586,6 +1605,7 @@ d4c84345cce14d66
 d559af9dc5a4216e
 d57da946b331fcbf
 d5864974cf456c56
+d58c2986df2acb45
 d5a674c7d98377ef
 d643eba273d45219
 d670c6ef40dd9960
@@ -1676,6 +1696,7 @@ dito allenamento
 dm 10
 donna dolce
 doogee b10
+doppia ruota
 dosa sapone
 dr scholl
 drenapur capsule
@@ -1782,6 +1803,7 @@ f314aab8cdbcd730
 f3560a3d5bd2b0b8
 f3760037a4a09085
 f3885edfd9da117d
+f38989159c38673a
 f3c106595439e6f6
 f3c748d0e7faca83
 f3e870f55089ffb7
@@ -2807,6 +2829,7 @@ https://www.doctorquality.it/wp-content/uploads/2024/05/0-1fab4b12-600-Kr-uterho
 https://www.doctorquality.it/wp-content/uploads/2025/04/nike_ck_ascorbato_potassio_200_bustine.webp
 https://www.doctorquality.it/wp-content/uploads/2025/04/s-l1600-1.webp
 https://www.doctorquality.it/wp-content/uploads/2025/05/grafiche-magento-pdv-bauzaar_-_2024-04-22t165541.823.png
+https://www.doctorquality.it/wp-content/uploads/2025/06/71DHtCD-YIL._UF8941000_QL80_.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/07/1437_54933_johnson-baby-olio-aloe-vera-300ml_12345_151103114605.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/07/617oKlOpZyL._AC_SL1200_.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/07/71y6roeefnl._ac_sl1500_.jpg
@@ -2826,6 +2849,7 @@ https://www.doctorquality.it/wp-content/uploads/2025/08/5e5f4f21-198d-4996-b013-
 https://www.doctorquality.it/wp-content/uploads/2025/08/61gj0eb946l._ac_sl1500_.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/08/61mgib8epql._ac_sl1500_.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/08/61s-ocyt_gl._ac_sl1500_.jpg
+https://www.doctorquality.it/wp-content/uploads/2025/08/6b51s6f51bsf.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/08/71o1h9oziil._ac_sl1500_.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/08/71qkblv16wl._ac_sl1200_.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/08/71sjsipqdel._ac_sl1500_-1.jpg
@@ -2842,6 +2866,7 @@ https://www.doctorquality.it/wp-content/uploads/2025/08/molacat-brinquedo-especi
 https://www.doctorquality.it/wp-content/uploads/2025/08/ventilatore-a-piantana-5-pale-in-acciaio-regolabile-oscillante-3-velocita-fs40-2_2_.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/08/wg535_1.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/09/000000000032.jpg
+https://www.doctorquality.it/wp-content/uploads/2025/09/000001.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/09/173160603477-3.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/09/1_15_2.png
 https://www.doctorquality.it/wp-content/uploads/2025/09/1_5_4.jpeg
@@ -2869,6 +2894,7 @@ https://www.doctorquality.it/wp-content/uploads/2025/09/camera_2_antenne_1.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/09/ddddddd.png
 https://www.doctorquality.it/wp-content/uploads/2025/09/delfino_massaggiante_1.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/09/diffusore-legno-1.jpg
+https://www.doctorquality.it/wp-content/uploads/2025/09/ezgif.com-webp-to-jpg.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/09/jiuhygytftc.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/09/jumper_batteria_1_.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/09/lima-rombo-100-180.jpg
@@ -2988,6 +3014,7 @@ https://www.doctorquality.it/wp-content/uploads/2026/05/dsfds.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/05/fdfdsf.png
 https://www.doctorquality.it/wp-content/uploads/2026/05/fgfgfgffg.png
 https://www.doctorquality.it/wp-content/uploads/2026/05/fresa_unghie.jpg
+https://www.doctorquality.it/wp-content/uploads/2026/05/fxdc.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/05/gbdgbdgnfh.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/05/pixlr-bg-result_7_.png
 https://www.doctorquality.it/wp-content/uploads/2026/05/presa_scart_1.jpg
@@ -3020,6 +3047,7 @@ https://www.doctorquality.it/wp-content/uploads/2026/10/5e6682e1-784e-43ce-bac1-
 https://www.doctorquality.it/wp-content/uploads/2026/10/601099825417186-0-1791295132954.webp
 https://www.doctorquality.it/wp-content/uploads/2026/10/6eae48d0-74a1-40c0-b700-c604f53edebf.webp
 https://www.doctorquality.it/wp-content/uploads/2026/10/7c45e239-1bcb-4780-9434-7cb4831d058d_2_11zon.webp
+https://www.doctorquality.it/wp-content/uploads/2026/10/8307e063-3609-4acc-b237-c24a46968691_5_11zon.webp
 https://www.doctorquality.it/wp-content/uploads/2026/10/842c0847-d68a-4104-87d5-bbbea6f4c4ca.webp
 https://www.doctorquality.it/wp-content/uploads/2026/10/97eb219e-fc2d-4ddf-8b0b-24ca090b83b4.webp
 https://www.doctorquality.it/wp-content/uploads/2026/10/98cf6769-f656-483e-938c-392622a876d4_6_11zon.webp
@@ -3058,6 +3086,7 @@ https://www.doctorquality.it/wp-content/uploads/2026/11/grfgfgfg.webp
 https://www.doctorquality.it/wp-content/uploads/2026/11/images_31_.webp
 https://www.doctorquality.it/wp-content/uploads/2026/11/immagine_whatsapp_2024-09-30_ore_22.49.16_e6375655.webp
 https://www.doctorquality.it/wp-content/uploads/2026/11/jgjhhg.webp
+https://www.doctorquality.it/wp-content/uploads/2026/11/m._nmbg_1.webp
 https://www.doctorquality.it/wp-content/uploads/2026/11/pink_otter.webp
 https://www.doctorquality.it/wp-content/uploads/2026/11/s-l1600_-_2023-04-05t115018.052.webp
 https://www.doctorquality.it/wp-content/uploads/2026/11/s-l1600_186_1.webp
@@ -3066,12 +3095,20 @@ https://www.doctorquality.it/wp-content/uploads/2026/11/schermata_2024-10-17_all
 https://www.doctorquality.it/wp-content/uploads/2026/11/scontimania_kit_4_in_1.webp
 https://www.doctorquality.it/wp-content/uploads/2026/11/screenshot_2026-11-10_150553_11zon.webp
 https://www.doctorquality.it/wp-content/uploads/2026/11/whatsapp_image_2024-10-30_at_09.42.27_2.webp
+https://www.lealine.eu/wp-content/uploads/2025/12/0031.jpg
+https://www.lealine.eu/wp-content/uploads/2025/12/510330310.jpg
 https://www.lealine.eu/wp-content/uploads/2026/02/00404-S-01-3-scaled.jpg
 https://www.lealine.eu/wp-content/uploads/2026/02/10179-S-01.jpg
+https://www.lealine.eu/wp-content/uploads/2026/02/25124-S-01-scaled.jpg
 https://www.lealine.eu/wp-content/uploads/2026/02/26495-S-01-scaled.jpg
+https://www.lealine.eu/wp-content/uploads/2026/02/37338-S-01-scaled.jpg
 https://www.lealine.eu/wp-content/uploads/2026/02/54396-S-01.jpg
 https://www.lealine.eu/wp-content/uploads/2026/02/65045-S-01.jpg
+https://www.lealine.eu/wp-content/uploads/2026/02/90560-S-01.jpg
+https://www.lealine.eu/wp-content/uploads/2026/02/90624-S-01.jpg
+https://www.lealine.eu/wp-content/uploads/2026/02/99217-S-01.jpg
 https://www.lealine.eu/wp-content/uploads/2026/02/99639-S-01-scaled.jpg
+https://www.lealine.eu/wp-content/uploads/2026/02/BU34306-S-02.jpg
 https://www.lealine.eu/wp-content/uploads/2026/05/eastpakzainouomogrigio_1.jpg
 https://www.thun.com/media/catalog/product/3/0/3000x3000_bimbi-dal-mondo-ecommerce_5.jpg
 https://www.thun.com/media/catalog/product/9/_/9.jpg
@@ -3412,6 +3449,7 @@ kingdom gt
 kingdom hearts
 kingroon arcobaleno
 kit 25
+kit 4
 kit 48
 kit desktop
 kit display
@@ -3558,6 +3596,7 @@ mombag 3in1
 monitor ktc
 monopattino due
 moondrop chu
+moto carabinieri
 moto mini
 motocicletta elettrica
 motosega
@@ -3677,6 +3716,7 @@ pellicola vetro
 peluche cavallo
 peluche classico
 peluche collezione
+peluche lilo
 peluche renna
 peluche scimmia
 pendrive pen
@@ -3731,6 +3771,7 @@ poltrona camera
 poltrona salotto
 polvcdg cuffie
 polvere acrilica
+pomello
 pompa elettrica
 ponte fiume
 poprace scala
@@ -3808,6 +3849,7 @@ robotime rokr
 rockbpros mini
 rockbros 1
 rockbros pantaloni
+roki gran
 rokr mechmix
 router cnc
 router mobile
@@ -4021,6 +4063,7 @@ tigernu 0
 tigernu chestbag
 timemore chestnut
 tisaniera detox
+titan bar
 titan pro
 titanic building
 tomlov 10
@@ -4064,6 +4107,7 @@ ulanzi as
 ulanzi ua12
 ulanzi ua20
 ulanzi vl49
+ultra retinol
 umidificatore aromi
 umidificatore bambini
 umorismo scientifico
@@ -4079,6 +4123,7 @@ vaso bottiglia
 vaso decorativo
 vector abbigliamento
 venditrice stoffe
+vent brush
 ventilatore collo
 ventilatore piantana
 ventilatore portatile
