@@ -188,6 +188,7 @@
 16 flaconi
 160d6cf99c40c2d3
 1613ee0ec8b30210
+16219427207cb9a5
 162571daec1193be
 163f07818aaae30a
 16577f2b25cb6dde
@@ -363,6 +364,7 @@
 298549016a0ad6b5
 29ca17e4e68d19c8
 29e330678b0e169c
+29f1ae36eeff52ea
 2a28cf9d797193a6
 2a2fd61fac50d101
 2a6a082831d3367a
@@ -716,6 +718,7 @@
 5acdd72e74f291d0
 5b0669b5bf2daad3
 5b5be35f6dd8d4b7
+5b9d0c2b908ac3b5
 5c1cc039c0e3cd57
 5c2604a809475011
 5c2c97b216dea496
@@ -757,6 +760,7 @@
 606c3e2f3381d7cf
 607713882c4986b2
 6078f54206c3c659
+60a9d9ec2714f9d9
 60d4670bc5e21eee
 60e4bebd15eaed60
 60fe8e273b76e5c1
@@ -862,6 +866,7 @@
 6f0bc528c461913c
 6f122bacb61ebc98
 6f6560c7ae6e21db
+6f75d5bf5015580b
 6f88b738cd0d8813
 6fb2830b32b6b04e
 6fb79418ac074348
@@ -953,6 +958,7 @@
 7a2662c6525a518b
 7a3e19b158cd8d97
 7a63633df532b326
+7a7ba0c12167243e
 7a956114c833daad
 7aa4478372c9fa81
 7ae360947f6b9814
@@ -1002,6 +1008,7 @@
 80820b1b868e3d6a
 809c8b5fa0e46bc5
 8109e58e0fd27cd3
+812 occhiali
 81564492b1d1517d
 8196927cf5f3c366
 8199b7bd646c1c79
@@ -1043,6 +1050,7 @@
 861bb921d479ab11
 866aa7c61064d66e
 8675c398f8184d56
+8678ffb2686174d3
 8694dbd78698d02c
 8697f1c3f92110be
 86a67fad0e30661d
@@ -1076,6 +1084,7 @@
 89fd194daf5ad30c
 8a34f40a7f0dc90e
 8a3d75c13a58d4a1
+8a571489828b1fb5
 8aa659951e31fd1f
 8ab09af372cb5d33
 8abae9193e2f051a
@@ -1123,6 +1132,7 @@
 8e7efda597d0eadd
 8f0f828a9cabbf81
 8f312a0b22c08b6b
+8f83470242aa8dc3
 8fa30487f9fc45bd
 8fca75e6ce5934de
 8fd35641e63f3be7
@@ -1205,6 +1215,7 @@
 99d3365d12475b7e
 99d59b6b691df29b
 9a1619171757b37c
+9a28acda3ae9b986
 9a355a6b12e6adef
 9a77869244c31a76
 9a914122545b8f2f
@@ -1230,6 +1241,7 @@
 9ea8756f5f5cb121
 9ec3ea50ca4ccd38
 9ecb1a3cab0f43f6
+9ed43801e5d23773
 9edf68f7dd559c68
 9efcf27a003bf673
 9f4afc433016b57f
@@ -1375,6 +1387,7 @@ allarmi acustici
 allsome perforatrice
 altair sint
 altoparlante amplificatore
+altoparlante speaker
 altoparlante wireless
 alzata porcellana
 alzatacco silicone
@@ -1681,6 +1694,7 @@ c028bb7a030467f9
 c02f7add2a6b9fc7
 c049cd6ff30fffad
 c0551e28641c7385
+c060c20dd1165812
 c06efd91fe7d353f
 c0a3dee47725caed
 c105eabbfdec9f8a
@@ -1693,6 +1707,7 @@ c18bda656d00bd73
 c1904d9448b6e131
 c1e122642da20081
 c205714e0bb15530
+c216fa769e24884b
 c22aeff799851ae1
 c25808dccb7523b6
 c26d219f66e9ae6b
@@ -1741,6 +1756,7 @@ c925e50583237019
 c972edecd9dcfdca
 c9883e8add4f7001
 c99606f32f2bb3df
+c9a08634ae5ff70f
 c9e277f40c28c56c
 ca051854eb774dd7
 ca2b9bd48e08847e
@@ -1863,6 +1879,7 @@ charm borsa
 chiave
 chiave elettrica
 chiave metallo
+chiave mozzo
 chiave regolabile
 chiavi bussola
 chiavi cricchetto
@@ -2127,11 +2144,13 @@ diffusore aromaterapia
 diffusore cane
 diffusore gatto
 diffusore gemme
+diffusore oli
 diffusore petali
 dirtbike hitway
 dischi lamellari
 discovery 550
 disidratatore alimenti
+dispenser crocchette
 dispenser porta
 dispenser sapone
 disponibile insta360
@@ -2381,6 +2400,7 @@ fb2aae4037103db9
 fb3d4918974ed901
 fb88c56a1c5f1a76
 fbc0657a79cd661c
+fbeb879087a92497
 fc0220ac0d2403a1
 fc414b7691542f4f
 fc6cc25408f6aba8
@@ -3619,6 +3639,7 @@ https://www.doctorquality.it/wp-content/uploads/2025/08/41ctgb7hazl._ac_.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/08/51_71gmr_hl._ac_sl1000_.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/08/51blck6uj7l._ac_sl1001_.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/08/51fbwtzduwl._sl1001_.jpg
+https://www.doctorquality.it/wp-content/uploads/2025/08/51m6q5_-wnl._ac_sl1126_.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/08/51mwc4tkhjl._ac_.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/08/5d8efe55b5447a3cb40a4fc1-5-large.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/08/5e5f4f21-198d-4996-b013-c36e6d875617.jpg
@@ -3630,6 +3651,7 @@ https://www.doctorquality.it/wp-content/uploads/2025/08/71o1h9oziil._ac_sl1500_.
 https://www.doctorquality.it/wp-content/uploads/2025/08/71qkblv16wl._ac_sl1200_.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/08/71sjsipqdel._ac_sl1500_-1.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/08/71xhaasni2l._ac_sl1500_.jpg
+https://www.doctorquality.it/wp-content/uploads/2025/08/altoparlante_wireless_arancione_laterale.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/08/elettrostimolatore_5_in_1_1.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/08/f_bdf.png
 https://www.doctorquality.it/wp-content/uploads/2025/08/fb1sf1b6s1fb.jpg
@@ -3638,6 +3660,7 @@ https://www.doctorquality.it/wp-content/uploads/2025/08/hfdkj.png
 https://www.doctorquality.it/wp-content/uploads/2025/08/htb1txsbai_vk1rjy0foq6xixvxa2-1.jpg_q50-1.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/08/kit-toelettatura-pulizia-lavaggio-cani-e-gatti-doccia-guanto-peli-e-asciugamano.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/08/microfono_modelli.jpg
+https://www.doctorquality.it/wp-content/uploads/2025/08/mini_speaker_born_for_music_206_2.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/08/molacat-brinquedo-especial-para-gatos-1-bolinha-de-brinde-selfbuy-514109_grande.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/08/ventilatore-a-piantana-5-pale-in-acciaio-regolabile-oscillante-3-velocita-fs40-2_2_.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/08/wg535_1.jpg
@@ -3693,6 +3716,7 @@ https://www.doctorquality.it/wp-content/uploads/2025/10/38f7aa1f907e8c8d362564c1
 https://www.doctorquality.it/wp-content/uploads/2025/10/41srtpifmjl._sl1000_.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/10/51m7bphaupl._ac_sl1500_.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/10/613eykes1dl._sl1020_.jpg
+https://www.doctorquality.it/wp-content/uploads/2025/10/61ajwiwtwvl._sl1001_.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/10/8148yhb6pkl._ac_sl1500_.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/10/chiave_1.jpg
 https://www.doctorquality.it/wp-content/uploads/2025/10/fsfddd_1.png
@@ -3741,6 +3765,7 @@ https://www.doctorquality.it/wp-content/uploads/2026/03/d5hd6h.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/db14c683-7043-4d50-a612-84ba41b79b36.png
 https://www.doctorquality.it/wp-content/uploads/2026/03/dfsad.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/dgsg.jpg
+https://www.doctorquality.it/wp-content/uploads/2026/03/dsfgsdgfdsgs.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/dsghshds.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/ewf.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/ewfew.png
@@ -3748,6 +3773,7 @@ https://www.doctorquality.it/wp-content/uploads/2026/03/ff.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/fgfg.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/fhfhgfh_1.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/fsdfsfsdfsdf.jpg
+https://www.doctorquality.it/wp-content/uploads/2026/03/gfdsgdsg_1_2-1.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/ghfdhgdgh.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/gjhg_1_1.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/gsdfgds.jpeg
@@ -3767,6 +3793,7 @@ https://www.doctorquality.it/wp-content/uploads/2026/03/pixlr-bg-result_4__2.png
 https://www.doctorquality.it/wp-content/uploads/2026/03/pixlr-bg-result_71__1.png
 https://www.doctorquality.it/wp-content/uploads/2026/03/res_4ddcf6f1dc106a8babc747b993912265.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/rossi_1.jpg
+https://www.doctorquality.it/wp-content/uploads/2026/03/s-l1600_-_2022-10-07t124711.775.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/s-l1600_1__86_2.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/s-l1600_1__97.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/03/s-l1600_2__97_1.jpg
@@ -3798,6 +3825,7 @@ https://www.doctorquality.it/wp-content/uploads/2026/05/dd68b6dc-8229-47bd-ab6d-
 https://www.doctorquality.it/wp-content/uploads/2026/05/dgbsgbsdfgb_1.png
 https://www.doctorquality.it/wp-content/uploads/2026/05/dictrolux_aspiracenere_600w_1.png
 https://www.doctorquality.it/wp-content/uploads/2026/05/dsfds.jpg
+https://www.doctorquality.it/wp-content/uploads/2026/05/ece30847-efd3-4d55-9539-55aaf6a6e0f2_7_11zon-1.webp
 https://www.doctorquality.it/wp-content/uploads/2026/05/fdfdsf.png
 https://www.doctorquality.it/wp-content/uploads/2026/05/fgfgfgffg.png
 https://www.doctorquality.it/wp-content/uploads/2026/05/fresa_unghie.jpg
@@ -3813,6 +3841,7 @@ https://www.doctorquality.it/wp-content/uploads/2026/05/s-l1600_5__18_1.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/05/s-l1600_6_1.png
 https://www.doctorquality.it/wp-content/uploads/2026/05/sfasfas_1.png
 https://www.doctorquality.it/wp-content/uploads/2026/05/soyto.jpg
+https://www.doctorquality.it/wp-content/uploads/2026/05/steril1.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/05/svbdbfbnfnhfgnf_1.jpg
 https://www.doctorquality.it/wp-content/uploads/2026/06/3dc94dd0-8caa-41f9-9827-cbc4ac080817_2_11zon.webp
 https://www.doctorquality.it/wp-content/uploads/2026/06/61hwqcfieil._ac_sl1001__1.jpg
@@ -3855,6 +3884,7 @@ https://www.doctorquality.it/wp-content/uploads/2026/11/41nlyparvkl._sl500_._ac_
 https://www.doctorquality.it/wp-content/uploads/2026/11/42b55a36-0ce7-4f98-8ff5-46c8821552e6_11zon.jpeg
 https://www.doctorquality.it/wp-content/uploads/2026/11/51cxg2ks00l._ac_sl1500_.webp
 https://www.doctorquality.it/wp-content/uploads/2026/11/51hffj7eerl._ac_sl1500_.webp
+https://www.doctorquality.it/wp-content/uploads/2026/11/51wtywqiigl._ac_.webp
 https://www.doctorquality.it/wp-content/uploads/2026/11/57b734aa-4422-4be6-ad52-913d756bb3bf_1_.webp
 https://www.doctorquality.it/wp-content/uploads/2026/11/6192imsrjrl._ac_sl1500__1.webp
 https://www.doctorquality.it/wp-content/uploads/2026/11/61ftyqnr98l._ac_sl1500_.webp
@@ -3907,28 +3937,33 @@ https://www.lealine.eu/wp-content/uploads/2026/02/37338-S-01-scaled.jpg
 https://www.lealine.eu/wp-content/uploads/2026/02/38005-S-01.jpg
 https://www.lealine.eu/wp-content/uploads/2026/02/38874-S-01-scaled.jpg
 https://www.lealine.eu/wp-content/uploads/2026/02/54396-S-01.jpg
+https://www.lealine.eu/wp-content/uploads/2026/02/60456-S-01.jpg
 https://www.lealine.eu/wp-content/uploads/2026/02/60477-S-01-scaled.jpg
 https://www.lealine.eu/wp-content/uploads/2026/02/65045-S-01.jpg
 https://www.lealine.eu/wp-content/uploads/2026/02/90560-S-01.jpg
 https://www.lealine.eu/wp-content/uploads/2026/02/90624-S-01.jpg
 https://www.lealine.eu/wp-content/uploads/2026/02/93280-S-01.jpg
+https://www.lealine.eu/wp-content/uploads/2026/02/94792-S-01-scaled.jpg
 https://www.lealine.eu/wp-content/uploads/2026/02/97660-S-01.jpg
 https://www.lealine.eu/wp-content/uploads/2026/02/99217-S-01.jpg
 https://www.lealine.eu/wp-content/uploads/2026/02/99414-S-01-scaled.jpg
 https://www.lealine.eu/wp-content/uploads/2026/02/99639-S-01-scaled.jpg
 https://www.lealine.eu/wp-content/uploads/2026/02/BU34306-S-02.jpg
 https://www.lealine.eu/wp-content/uploads/2026/02/BU36820L-S-01.jpg
+https://www.lealine.eu/wp-content/uploads/2026/02/D812-S-02.jpg
 https://www.lealine.eu/wp-content/uploads/2026/02/N50901-S-01.jpg
 https://www.lealine.eu/wp-content/uploads/2026/02/P16154-S-01.jpg
 https://www.lealine.eu/wp-content/uploads/2026/02/TW38582-S-01-scaled.jpg
 https://www.lealine.eu/wp-content/uploads/2026/02/V574303-S-01.jpg
 https://www.lealine.eu/wp-content/uploads/2026/02/Y8004103-S-01.jpg
+https://www.lealine.eu/wp-content/uploads/2026/03/600318100.jpg
 https://www.lealine.eu/wp-content/uploads/2026/04/043075.jpg
 https://www.lealine.eu/wp-content/uploads/2026/04/st10466.jpg
 https://www.lealine.eu/wp-content/uploads/2026/04/st74400.jpg
 https://www.lealine.eu/wp-content/uploads/2026/05/eastpakzainouomogrigio_1.jpg
 https://www.lealine.eu/wp-content/uploads/2026/09/20172-S-01-scaled.jpg
 https://www.lealine.eu/wp-content/uploads/2026/09/20208-S-01-scaled.jpg
+https://www.lealine.eu/wp-content/uploads/2026/09/91765-S-01.jpg
 https://www.lealine.eu/wp-content/uploads/2026/09/93546-S-01.jpg
 https://www.thun.com/media/catalog/product/3/0/3000x3000_bimbi-dal-mondo-ecommerce_5.jpg
 https://www.thun.com/media/catalog/product/9/_/9.jpg
@@ -4357,6 +4392,7 @@ jurassic world
 jxc ae4386
 kabao scatola
 kapvoe occhiali
+karseell maca
 kawaii cinnamoroll
 kayou one
 kayou panini
@@ -4516,13 +4552,16 @@ mini borsa
 mini calendario
 mini campo
 mini cane
+mini cassa
 mini cerbiatto
 mini elefante
 mini gatto
 mini gufo
+mini kit
 mini lampada
 mini lumaca
 mini pettirosso
+mini raffreddatore
 mini rana
 mini smerigliatrice
 mini telefono
@@ -4617,6 +4656,7 @@ onevan 5500w
 onevan kit
 onevan spargiconcime
 onikuma x15
+optitag duo
 orcio bomboniera
 orecchini ad
 orecchini cerchio
@@ -4705,6 +4745,7 @@ pesi caviglie
 pesi oscillazione
 pet pooper
 pet portatile
+pets protector
 pettine
 pettine elettrico
 pettine laser
@@ -4875,6 +4916,7 @@ runner antimacchia
 runner cotone
 ruota porta
 s09 affilacoltelli
+sabbie mobili
 sabrina carpenter
 sacra famiglia
 sagome puzzle
@@ -4905,6 +4947,7 @@ scheda grafica
 schermo cruscotto
 sciarpa navetta
 sciarpa poliestere
+scopa elettrica
 scovolino bagno
 scrivania trucco
 scultura uccello
@@ -4923,6 +4966,7 @@ senny cuccia
 sensore apertura
 sensore impulsi
 sensore porte
+separatore box
 serenity 2mm
 sh72 65w
 shahe acciaio
@@ -5003,6 +5047,7 @@ startrc custodia
 stazione ricarica
 stendipanni retrattile
 stereo
+sterilizzatore salone
 street fighter
 strumenti chirurgici
 strumento compressore
