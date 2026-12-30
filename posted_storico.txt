@@ -2,6 +2,7 @@
 # Qui il bot scrive tutti i prodotti gia' postati su Telegram.
 # STORICO PRODOTTI POSTATI - NON CANCELLARE MAI QUESTO FILE!
 # Se lo cancelli, il bot ricomincia a postare gli stessi prodotti!
+0001a4da2078c3ec
 0011f3ada5a3d8f6
 00229c70dc4d99a6
 0028cac8b50e37f5
@@ -455,6 +456,7 @@
 1ac2f430f6aa6af9
 1ac7e596ee4109e5
 1ae8c64c3b368cd6
+1af7e0e6600f8a87
 1afcef3a2c937fb9
 1b13638384c45518
 1b21790b90234708
@@ -640,6 +642,7 @@
 2190613311d7908f
 21a1734fc28117aa
 21ace28167854a34
+22347271a4bd0478
 2261e60364fd5848
 226a2a126712291b
 2274 technik
@@ -1248,6 +1251,7 @@
 467fa198f4cc6449
 469192514940a52a
 46a08f2ba045e5b5
+46a370b4c3d6c710
 46a3e5ce7349840e
 46cbe66c39ac9da9
 46cm reborn
@@ -1469,6 +1473,7 @@
 547d23bd678871a1
 547f583a22167593
 549b32ad1c5ab38d
+549f993a842a1d9d
 54a63a3914e67d80
 54a899cf1caeed11
 54e43e3d3e27e37d
@@ -1550,6 +1555,7 @@
 59f616f248bf53d9
 5a22daa22d30099b
 5a28893f70a52ed3
+5a4c9661352e2856
 5a5ddec7d10dd036
 5a6b02462fc7c7ab
 5a85431e1e23f279
@@ -1656,6 +1662,7 @@
 607713882c4986b2
 6078f54206c3c659
 6081689d2daa0333
+60884d35b4b790a2
 60a35a3ea85fee55
 60a9d9ec2714f9d9
 60acb80c3ef3d66e
@@ -1764,6 +1771,7 @@
 6719c0e072d6cb19
 67270b13a5b01a33
 67290305c09fd938
+674f629e55f23703
 67614047e241b1b9
 6767244b5ff4da47
 676960be95404e66
@@ -2140,6 +2148,7 @@
 7ed19f33202e45b7
 7edbc42a2e547db1
 7efeb36f67b6bd95
+7f1cf46f99e8197c
 7f2e480d4813407d
 7f37cc89846f526a
 7f423e6e153fe10c
@@ -2596,6 +2605,7 @@
 9bd8d6461789d095
 9bf24cba5ef35c0f
 9bfac7902347362c
+9c0b7f05991494fc
 9c4fbb29d7ee3b50
 9c824f5b17b60c76
 9c8eb76c534d68d7
@@ -2607,6 +2617,7 @@
 9cee60327689ee8e
 9cf911b83e84d0d0
 9cfb5321826a237f
+9d2cedf43d0c7e27
 9d34572ad8d8d6ef
 9d352e2df06868cf
 9d365d3606ec2801
@@ -2755,6 +2766,7 @@ a66db59343912418
 a67aedc215255845
 a6ac41bb40a72eab
 a6b16cd0a00c716e
+a6bbbfd840a2c573
 a6cd8a3def13f381
 a6ce612ff559fb1b
 a6ec7714d4e6f49e
@@ -3081,6 +3093,7 @@ aspirapolvere lavapavimenti
 aspirapolvere multifunzione
 aspirapolvere senza
 aspirapolvere tappezzeria
+aspiratore polvere
 assassin s
 assault concentrato
 assorbitore umidit
@@ -3882,6 +3895,7 @@ carta bolle
 carte anime
 carte collezione
 carte gioco
+carte my
 carte pok
 cartuccia aghi
 casa country
@@ -3919,6 +3933,7 @@ cavo dati
 cavo feyree
 cavo hdmi
 cavo mpps
+cavo retrattile
 cavo rinforzato
 cavo scartt
 cavo spina
@@ -4143,6 +4158,7 @@ conentool 4
 conentool tagliasiepi
 conf 2
 confezione 10
+confezione 12
 confezione 2
 confezione 4
 confezione 40
@@ -4476,6 +4492,7 @@ dc203b462db5360d
 dc4323 borsa
 dc43b7da2de07f77
 dc49748acbd0a051
+dc5ff4c957dc543e
 dc62d5f520118d69
 dc6763f10e5cf629
 dc727e81b125233c
@@ -4670,6 +4687,7 @@ e224080c9619ace0
 e22b0032ef9b189e
 e23b56e1def08dfc
 e2556a858b8dd689
+e2567ba629a68b0f
 e25b5a416ffd0ead
 e26995d10501460d
 e26c08023737a9ba
@@ -4957,6 +4975,7 @@ f1d7b0ff81be710a
 f1dee86c0fc29288
 f1deeeb2ad24f599
 f1e41e4b38ef6881
+f2037b2b515d25ab
 f204cb32d7c8af30
 f216f4c33eaf3bd4
 f2219db8a7849e5e
@@ -5257,6 +5276,7 @@ fornelli gas
 forte nastro
 fortify quick
 fossibot f2400
+fotocamera termica
 fotocamera titanium
 foxbox orologio
 foxer 2026
@@ -5513,6 +5533,7 @@ https://ae-pic-a1.aliexpress-media.com/kf/A6b5d62b485ee4add95f7f1f2ddfd3557C.png
 https://ae-pic-a1.aliexpress-media.com/kf/A6d064785b31941c38c7681f5cfcae117s.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/A6d41c64e70bc44e7892de3a88d89296bC.jpeg
 https://ae-pic-a1.aliexpress-media.com/kf/A6d57acdaff0b4bca9ad575fdeebd145ej.jpg
+https://ae-pic-a1.aliexpress-media.com/kf/A6e301718b2074e3cb8ae2aa4c077580b3.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/A7160b423d4764c8fa4c88153b673e564F.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/A76c0584d9cd74d08b9197408e4b895cdQ.png
 https://ae-pic-a1.aliexpress-media.com/kf/A7713e91908704524b987eb471485f5ffs.jpg
@@ -5739,6 +5760,7 @@ https://ae-pic-a1.aliexpress-media.com/kf/S00aeae2d33844f559ef332883f957d9cZ.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S00d180309cc14974bda6c1e2a0142e5ef.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S00fd997468e64b2088ca4488d8a3cd144.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S013cfaeeff5c49faa7a36900881ed6130.png
+https://ae-pic-a1.aliexpress-media.com/kf/S0143073664874580baba10aff3aa9473N.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S01473441fa494dcfbb902f86a8b1da78d.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S016f716871f1442d9cd339967ed03429t.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S01943b63e39647e8a6a33697c2de9648r.png
@@ -6198,6 +6220,7 @@ https://ae-pic-a1.aliexpress-media.com/kf/S36c203440aac428bac0fa521f3d7ae64C.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S36ce915c182e4a9485f95139c852ad848.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S36e9dea63ae2426fb4731294733adeecf.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S36fc038e395d4103a5d047b31687d74aT.jpg
+https://ae-pic-a1.aliexpress-media.com/kf/S36ff8dff3e9e407cbd27afc6975e4fc17.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S3714b2355c2941da95e81a7172aa7495H.png
 https://ae-pic-a1.aliexpress-media.com/kf/S372a2d3461f742609abad359ca4880edA.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S37901833862948c89292ec6163bc0619H.jpg
@@ -6352,6 +6375,7 @@ https://ae-pic-a1.aliexpress-media.com/kf/S47be25ac53934ec3a43fa18a7a66a31cP.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S47f0a4a2aeb54fcdbab217cf0cf860103.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S47fb48a77a104f2b9d0e229645754e08f.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S48004d8cb22e464b9991a82b342da96b7.jpeg
+https://ae-pic-a1.aliexpress-media.com/kf/S481b0f835d4845139750d4f0ba6e0542i.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S48247216d0d742359c2d10b5c85abf3eV.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S4833b6e50c474a419e5b1bf7f6c3b96fz.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S483de10c802841caa13ff243dbd1fa33K.jpg
@@ -6454,6 +6478,7 @@ https://ae-pic-a1.aliexpress-media.com/kf/S52c82ed777824293be59e82e9ade2744j.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S52d5e12458e64132ad96cd9608aeb0bbI.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S52ea4943a74049f7b60e09a9ec87c2775.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S52efc51f877e4719acf02b7a533c2cf9H.jpg
+https://ae-pic-a1.aliexpress-media.com/kf/S5311ededd2724438a0c648f59f6d0c8dw.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S532102d4cb924a5693624ee35703a6ed2.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S5339df81463e4b3db81748aec15ab85bu.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S537249f1c7cc41f585786a525829a579P.jpg
@@ -6551,6 +6576,7 @@ https://ae-pic-a1.aliexpress-media.com/kf/S5fa846f477e04f438950c5303a8b08f6H.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S5fcbeb61388340df9a5a7737e236a82bw.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S5fd66335d4444005876cd33b5e4c4292c.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S603830d348734db798645a8133ea50590.jpg
+https://ae-pic-a1.aliexpress-media.com/kf/S604fbd3ab3794eb89267480f3c51e95aL.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S6052f9cf81e24a03bd4dbaa75c15df867.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S606feab07c374b1f8cbc6ad474dbfadfO.png
 https://ae-pic-a1.aliexpress-media.com/kf/S60739fc1278e4c26873b498fb935527eW.png
@@ -6589,6 +6615,7 @@ https://ae-pic-a1.aliexpress-media.com/kf/S637c8246b1764df5b866eff069ff44fd7.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S638870b8e32d4745ad69065e0506e7fdJ.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S63a87e8f79f7488cafc2291617dea7704.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S63d9d25536844ea5a64b48a4e5650351d.jpg
+https://ae-pic-a1.aliexpress-media.com/kf/S6424eb48fe4f47d689d8cda85ad5f4cdD.png
 https://ae-pic-a1.aliexpress-media.com/kf/S643bfd8cdbee407c93a862916a59b79ew.png
 https://ae-pic-a1.aliexpress-media.com/kf/S644f70b6ca2e4134925e97a30a126bcda.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S646b3980abd046219606ccf891a4c262T.jpg
@@ -6943,6 +6970,7 @@ https://ae-pic-a1.aliexpress-media.com/kf/S929faf455ac740fc81e59c70f66151bbz.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S92a3f28a66ba4f41b91862da1eeea68a0.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S92a93f8694c94f2a967e8b752b5a30d6i.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S92ccf8c6c1e84bebbc4709f3da44abd9J.jpg
+https://ae-pic-a1.aliexpress-media.com/kf/S92f1807bb57f4fbc803aa2bc4933bbcbz.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S931fdc23e9b74bdb9352a47441f8ac7fH.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S9335de6848f542d7b7d0af74d124985eg.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S93642dca852a40b8a0781ab98353447cU.jpg
@@ -7028,6 +7056,7 @@ https://ae-pic-a1.aliexpress-media.com/kf/S9d71f51de9c147afa6e1f3dceed8d262p.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S9d845d6b86fb4232878319d7ad5bd419g.png
 https://ae-pic-a1.aliexpress-media.com/kf/S9da6b69897984c09877fef077965a2b1K.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S9dd729f89f3e44e09d9c6b3808f9d02bZ.jpg
+https://ae-pic-a1.aliexpress-media.com/kf/S9e10f85b636b4c5a9fe563013f2d25f0o.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S9e117bad4d084864aa8853b60e9f70006.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S9e257d3e8c2c40cbb943db2c425edec8V.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/S9ea51520c9d24eabbe494e957ba6458aj.png
@@ -7183,6 +7212,7 @@ https://ae-pic-a1.aliexpress-media.com/kf/Sb13c009fd87c430887b0fe1ea1c47202l.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/Sb17895f0ea754ba0ab937e3a478ded57I.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/Sb18ab63d6e2545bebe47cc9e6e743b6dN.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/Sb19fe8dcca254f309f0b8002c9a56b735.jpg
+https://ae-pic-a1.aliexpress-media.com/kf/Sb1cf13705bf94c41b01c70a1bb4ac5b58.png
 https://ae-pic-a1.aliexpress-media.com/kf/Sb20d1176917c461ab25f6a57da8f4afe4.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/Sb215dc18930140d49ca4ec225c42e41cj.png
 https://ae-pic-a1.aliexpress-media.com/kf/Sb2232a010e744b95bc057ebc667c58e2a.jpg
@@ -7201,6 +7231,7 @@ https://ae-pic-a1.aliexpress-media.com/kf/Sb3d3cc8e86c04db09e25999ea46cf86ag.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/Sb3d3dd96963f4ea9af74a6411bcc8f69g.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/Sb3ef157ac0df447b926e52432c18d758B.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/Sb3fe8ac7ce0b4d41b9f045f57ad6d4f0u.jpg
+https://ae-pic-a1.aliexpress-media.com/kf/Sb41e6de6bfe542428c669da40191a7c8v.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/Sb42f89ff06a64c289b44477a15aded8cd.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/Sb43b83f2e5104f5782b700e1dd03d03cH.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/Sb443179341e046d1ad2138d9b5cccaeb1.jpg
@@ -7370,6 +7401,7 @@ https://ae-pic-a1.aliexpress-media.com/kf/Sc9e4a6d73cee4bc3a9f95e1922637a73l.png
 https://ae-pic-a1.aliexpress-media.com/kf/Sca0130abeefd45fea6084f0e5ef16c29I.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/Sca2425aa947d4597bddc5a329082ed78w.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/Sca6a10bb781144bb9b2670e05144d98cd.png
+https://ae-pic-a1.aliexpress-media.com/kf/Sca88892a0bd149ffaae31d6a3f98f0b5K.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/Sca97c2ae85de4343bc96ceb5e8c41523R.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/Scab14315bda14e0586e608db64f762509.png
 https://ae-pic-a1.aliexpress-media.com/kf/Scac27b13a87048038118fa1194340fb6N.jpg
@@ -7403,6 +7435,7 @@ https://ae-pic-a1.aliexpress-media.com/kf/Sce00f37721864270b6029ba05ef42bffu.png
 https://ae-pic-a1.aliexpress-media.com/kf/Sce1171fc9d964468981e05e4ae0fdbb1j.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/Sce1eefc092e04e3cbddbd5450f83c575a.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/Sce3afdd0e993471294e61b3f4d697df6v.jpg
+https://ae-pic-a1.aliexpress-media.com/kf/Sce458ffc4cfb463192a5d622423b9416q.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/Sce59f0800aaa4beb89429791cdbdabb9v.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/Sce5c0221aef24773b4935187ac966bbbb.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/Sce6d098e376346739d7676ce59ed63f4v.jpg
@@ -7657,6 +7690,7 @@ https://ae-pic-a1.aliexpress-media.com/kf/Sea53c1f6a65649f8b431d68974cbd19ao.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/Sea97dac1c1c04099a8a87d863269479d0.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/Seb0ed5f213ab431b926f6e68cc9d5fb2B.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/Seb1cea9ccd404530a8f1fdeb21dcc2137.png
+https://ae-pic-a1.aliexpress-media.com/kf/Seb24d6963cb3406aa5b83d533e59abcfY.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/Seb4f14c480d74ed487cdff9e12590219n.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/Sebbb7adbc20548ed9d372582aee6f7e1z.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/Sebcda367b85d4f3e939d54cb2337a310E.jpg
@@ -7822,6 +7856,7 @@ https://ae-pic-a1.aliexpress-media.com/kf/Sfde549653e9a492e8fa342eee25be8efD.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/Sfde617107cc04f80b5cd7585e9cfb591b.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/Sfe13fcf79ba04d96aa60744e2d5b874f4.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/Sfe5824cba49b4912a4b8dbc119078cb0U.jpg
+https://ae-pic-a1.aliexpress-media.com/kf/Sfe630dd5453944a68d1d7b4b546429e95.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/Sfebbd44a49d542dc95f74ac438f56a0eN.jpg
 https://ae-pic-a1.aliexpress-media.com/kf/Sfed190d330a947529732d52f9efc4d3eX.jpeg
 https://ae-pic-a1.aliexpress-media.com/kf/Sfeddd8d5374b499fa5909527d378290d5.jpg
@@ -9535,6 +9570,7 @@ lefant m2l
 leggings sportivi
 leggio spartiti
 lemorele 200m
+lemorele sd1l
 lemorele tc100
 lenzuola bambina
 letoyo esca
@@ -9595,6 +9631,7 @@ lucidatrice rotativa
 lucidatrice rotorbitale
 lunch box
 lussuoso copripiumino
+m vave
 m4 monitor
 m55599 nuovi
 macchina biscotti
@@ -9619,6 +9656,7 @@ macchina spelatura
 macchina tatuaggi
 macchina ultrasuoni
 macchina vibrante
+macchina waffle
 macchinario analisi
 machenike g6v2
 macina sale
@@ -9917,6 +9955,7 @@ newboler 2
 newboler 2025
 newboler borse
 newboler gilet
+nextion nx3224k028
 nextool micro
 nextool mini
 nextool silver
@@ -9952,6 +9991,7 @@ occhiali lettura
 occhiali sole
 occhiali sportivi
 occhiali tattici
+oculare svbony
 oculare zoom
 offbondage mini
 offbongage portapacchi
@@ -10189,6 +10229,7 @@ pinza legno
 pinza spelafili
 pinze gola
 pinze idrauliche
+pinze morsetto
 pinze pressione
 pinze vetro
 pipetta laboratorio
@@ -10472,6 +10513,7 @@ rokr puzzle
 rosahqnda porta
 rotolo cartine
 rotore turbina
+rouno originale
 router cnc
 router mobile
 router tenda
@@ -10580,6 +10622,7 @@ sedia dondolo
 sedia pranzo
 sedie pieghevoli
 seer 1
+seesii gr02
 seesii wh710p
 sega alternativa
 sega catena
@@ -11096,6 +11139,7 @@ torcia rgb
 torcia tascabile
 tornio fresatura
 torre 3
+torre tiragraffi
 tortiera porcellana
 toshiba a3
 tostapane elettrico
@@ -11378,6 +11422,7 @@ yofidra levigatrice
 yofidra motosega
 yofidra pompa
 yofidra sega
+yofidra spruzzatore
 yofidra tagliasiepi
 youme 4s
 ysido 4a
